@@ -1,0 +1,5 @@
+{
+  "name": "Copy of FortressKey",
+  "description": "An interactive password strength analyzer and brute-force attack simulator that visualizes security metrics and provides AI-powered security advice.",
+  "requestFramePermissions": []
+}
